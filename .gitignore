@@ -1,0 +1,20 @@
+/vendor/
+/node_modules/
+/uploads/
+
+# Firebase credentials / secrets
+/config/firebase_credentials.json
+/g4ce-website-firebase-adminsdk-fbsvc-e13cff1069.json
+*.key
+*.pem
+*.p12
+
+# Environment/config overrides
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
